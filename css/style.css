@@ -75,8 +75,7 @@ nav a.active {
   text-align: center;
   padding: 90px 20px;
   background: linear-gradient(135deg, rgba(99,102,241,0.18), rgba(139,92,246,0.16));
-  border-radius: 24px;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+  /* border-radius: 24px; */
 }
 
 .hero h1 {
@@ -134,7 +133,7 @@ nav a.active {
   border-radius: 8px;
   transition: transform 0.3s;
   height: 200px;
-  /* object-fit: cover; */
+  object-fit: cover;
   cursor: pointer;
 }
 
